@@ -1,6 +1,6 @@
 # Asnlookup* 
 
-**La herramienta no es completamente compatible y se requieren de las siguientes acciones para que funcione correctamente en Windows**
+**ATENCIÓN: la herramienta no es completamente compatible y se requieren de las siguientes acciones para que funcione correctamente en Windows**
 
 Esta herramienta buscará en una base de datos actualizada el ASN de una organización específica y luego usará este último para buscar todas las direcciones IP (IPv4 e IPv6) registradas y propiedad de la organización.
 
@@ -20,7 +20,7 @@ info: [https://github.com/yassineaboukir/Asnlookup#usage](https://github.com/yas
 
 4. Una vez introducida la licencia, editar el archivo _asnlookup.py_ , agregando después de _import os_ las siguientes lineas:
 
-  **Se presupone que la herramienta se encuentre en el disco _C:_ **
+  Suponiendo que la herramienta se encuentre en el disco _C:_ ...
 
 * `os.system('python C:\RelaTools\Asnlookup\asnlookup.py')`
 
