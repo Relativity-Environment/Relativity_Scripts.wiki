@@ -34,4 +34,8 @@ info: [https://github.com/yassineaboukir/Asnlookup#usage](https://github.com/yas
 
 `python asnlookup.py -o twitter`
 
-`python asnlookup.py -n="--top-ports 65535" -o twitter`
+`python asnlookup.py -n="--top-ports 65535" -o baleares`
+
+
+
+
