@@ -2,10 +2,10 @@ Welcome to the Relativity_Scripts wiki!
 
 # 1. Recopilación de Información
 
-### ASN:
+### ASN
 [asnlookup](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Asnlookup)
 
-### Dominios:
+### DNS y Dominio
 [fierce](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Fierce)
 
 [aquatone](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Aquatone)
