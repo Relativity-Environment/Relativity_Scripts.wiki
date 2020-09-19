@@ -20,6 +20,5 @@ URL PROYECTO: [https://github.com/michenriksen/aquatone](https://github.com/mich
 ![aquatone](https://user-images.githubusercontent.com/16743730/93672375-a9e59080-faaa-11ea-92c2-ecdd665aa37b.png)
 
 Al finalizar se crea un report con el resultado
-[https://user-images.githubusercontent.com/16743730/93672919-6ccdce00-faab-11ea-80b4-6ae9a0d0379e.png](https://user-images.githubusercontent.com/16743730/93672919-6ccdce00-faab-11ea-80b4-6ae9a0d0379e.png)
-
+![aquatone2](https://user-images.githubusercontent.com/16743730/93672919-6ccdce00-faab-11ea-80b4-6ae9a0d0379e.png)
 
