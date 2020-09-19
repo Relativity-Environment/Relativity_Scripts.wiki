@@ -14,3 +14,5 @@ Welcome to the Relativity_Scripts wiki!
 
 ### Enumeración sistema operativo
 [LDAPdomaindump](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/LDAPdomaindump)
+
+[WES-NG](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/WES-NG)
