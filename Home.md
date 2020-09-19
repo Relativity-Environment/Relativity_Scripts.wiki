@@ -11,3 +11,6 @@ Welcome to the Relativity_Scripts wiki!
 [aquatone](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Aquatone)
 
 [CCrawlDNS](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/CCrawlDNS)
+
+### Enumeración sistema operativo
+[LDAPdomaindump](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/LDAPdomaindump)
