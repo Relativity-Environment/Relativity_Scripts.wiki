@@ -4,4 +4,4 @@ FOCA es una herramienta que se utiliza principalmente para encontrar metadatos e
 
 Aunque la herramienta ya esta instalada es necesario instalar MSSQLSERVER Express , para ello ejecutar el _install_SQLexpress.bat_ que se encuentra en la misma carpeta que acceso directo.
 
-![foca](https://user-images.githubusercontent.com/16743730/93685815-2cbe1980-fab2-11ea-9487-2e92b9f8a1ad.png))
+![foca](https://user-images.githubusercontent.com/16743730/93685815-2cbe1980-fab2-11ea-9487-2e92b9f8a1ad.png)
