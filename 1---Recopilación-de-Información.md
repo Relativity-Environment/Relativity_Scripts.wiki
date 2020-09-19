@@ -8,20 +8,21 @@ info: [https://github.com/yassineaboukir/Asnlookup#usage](https://github.com/yas
 
 1. Crear una cuenta de usuario gratuita
 
-[https://www.maxmind.com/en/geolite2/signup](https://www.maxmind.com/en/geolite2/signup)
+* [https://www.maxmind.com/en/geolite2/signup](https://www.maxmind.com/en/geolite2/signup)
 
 2. Generar una nueva clave de licencia
 
-`My Licenese Key > Generate new license key` > Elegir _No_ para _Will this key be used for GeoIP Update?_
+* `My Licenese Key > Generate new license key` > Elegir _No_ para _Will this key be used for GeoIP Update?_
 
 3. Agregar clave de licencia al 'config.py'
 
 4. Una vez introducida la licencia, editar el archivo _asnlookup.py_ , agregando después de _import os_:
 
-* en caso de que 'RELATOOLS' se encuentre en el disco _C:_ :
+   - en caso de que 'RELATOOLS' se encuentre en el disco _C:_ 
 
-`os.system('python C:\RelaTools\Asnlookup\asnlookup.py')`
-`os.system('python C:\RelaTools\Asnlookup\config.py')`
+* `os.system('python C:\RelaTools\Asnlookup\asnlookup.py')`
+
+* `os.system('python C:\RelaTools\Asnlookup\config.py')`
 
 
 
