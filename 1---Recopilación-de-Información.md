@@ -24,6 +24,6 @@ info: [https://github.com/yassineaboukir/Asnlookup#usage](https://github.com/yas
 
 * `os.system('python C:\RelaTools\Asnlookup\config.py')`
 
-
+5. Ahora ir a la sección de descargas de [GEOIP](https://www.maxmind.com/en/accounts/361367/geoip/downloads)
 
 
