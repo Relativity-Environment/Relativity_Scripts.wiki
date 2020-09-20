@@ -23,6 +23,8 @@ Welcome to the Relativity_Scripts wiki!
 ### OSINT
 
 ### Red
+[NMap](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/NMap---ZenMap)
+
 [NetworkMiner](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/NetworkMiner)
 
 [IPScan](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/IPScan)
