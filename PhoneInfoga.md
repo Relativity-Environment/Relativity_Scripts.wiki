@@ -1,0 +1,3 @@
+PhoneInfoga es una herramienta avanzada para escanear números de teléfono internacionales utilizando solo recursos gratuitos. El objetivo es recopilar primero información estándar como el país, el área, el operador y el tipo de línea de cualquier número de teléfono internacional con muy buena precisión. Luego busque huellas en los motores de búsqueda para tratar de encontrar el proveedor de VoIP o identificar al propietario.
+
+URL PROYECTO: [https://github.com/sundowndev/PhoneInfoga](https://github.com/sundowndev/PhoneInfoga)
