@@ -167,3 +167,7 @@ Fuerza bruta contra el protocolo SSH:
 `nmap --script ssh-brute.nse 192.168.41.14`
 
 
+***
+
+Guía MAN online: [https://nmap.org/book/man.html](https://nmap.org/book/man.html)
+
