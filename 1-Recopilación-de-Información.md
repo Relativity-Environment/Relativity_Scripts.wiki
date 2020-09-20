@@ -63,3 +63,4 @@ Welcome to the Relativity_Scripts wiki!
 ### Social Media
 [Instagram-py](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Instagram-py)
 
+[Sherlock](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Sherlock)
