@@ -48,6 +48,7 @@ Welcome to the Relativity_Scripts wiki!
 
 [IPScan](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/IPScan)
 
+[NetfoxDetective](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/NetfoxDetective)
 
 ***
 
