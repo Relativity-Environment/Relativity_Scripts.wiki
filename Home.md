@@ -23,6 +23,8 @@ Welcome to the Relativity_Scripts wiki!
 ### OSINT
 
 ### Red
-[https://github.com/Relativity-Environment/Relativity_Scripts/wiki/IPScan](NetworkMiner)
+[](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/IPScan)
 
-###
+[IPScan](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/IPScan)
+
+
