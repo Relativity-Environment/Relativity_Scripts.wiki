@@ -64,3 +64,5 @@ Welcome to the Relativity_Scripts wiki!
 [Instagram-py](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Instagram-py)
 
 [Sherlock](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Sherlock)
+
+[Ultimate-Facebook-Scraper](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Ultimate-Facebook-Scraper)
