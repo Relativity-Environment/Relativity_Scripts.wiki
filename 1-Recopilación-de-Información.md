@@ -31,6 +31,8 @@ Welcome to the Relativity_Scripts wiki!
 ### OSINT
 [Maltego-Community](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Maltego-(Community))
 
+[Spiderfoot](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Spiderfoot)
+
 ***
 
 ### Red
