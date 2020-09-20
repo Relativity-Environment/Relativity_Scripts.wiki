@@ -2,4 +2,6 @@ Maltego es una herramienta para el análisis de enlaces de forma visual que disp
 
 URL PROYECTO (documentación): [https://docs.maltego.com/support/home](https://docs.maltego.com/support/home)
 
-Guía de inicio de fwhibbit: [https://fwhibbit.es/introduccion-a-maltego](https://fwhibbit.es/introduccion-a-maltego)
+Guía de inicio de [fwhibbit](https://fwhibbit.es/): [https://fwhibbit.es/introduccion-a-maltego](https://fwhibbit.es/introduccion-a-maltego)
+
+Terraforms cortesía de [Elevenpaths](https://www.elevenpaths.com/es/labstools/maltego-transforms-for-tacyt/index.html)
