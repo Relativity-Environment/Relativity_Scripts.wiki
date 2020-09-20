@@ -36,8 +36,10 @@ Tanto NULL, XMAS y FIN no pueden distinguir entre puertos abiertos y filtrados e
 Para ver mayor nivel de detalle uasr la opción -v.
 
 
+***
 
-La opción -T es para especificar templates de Timing: 
+
+**La opción -T es para especificar el Timing: **
 
 0 paranoid 
 
@@ -51,8 +53,10 @@ La opción -T es para especificar templates de Timing:
 
 5 insane 
 
+***
 
-Barrido de ping:
+
+**Barrido de ping:**
 
 `nmap -sP`
  
