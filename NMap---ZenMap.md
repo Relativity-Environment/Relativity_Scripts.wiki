@@ -109,15 +109,23 @@ Actualizar la base de datos:
 
 OPCIONES: 
 
-auth: ejecuta todos sus scripts disponibles para autenticación
-default: ejecuta los scripts básicos por defecto de la herramienta
-discovery: recupera información del target o víctima
-external: script para utilizar recursos externos
-intrusive: utiliza scripts que son considerados intrusivos para la víctima o target
-malware: revisa si hay conexiones abiertas por códigos maliciosos o backdoors (puertas traseras)
-safe: ejecuta scripts que no son intrusivos
-vuln: descubre las vulnerabilidades más conocidas
-all: ejecuta absolutamente todos los scripts con extensión NSE disponibles
+auth: ejecuta todos sus scripts disponibles para autenticación.
+
+default: ejecuta los scripts básicos por defecto de la herramienta.
+
+discovery: recupera información del target o víctima.
+
+external: script para utilizar recursos externos.
+
+intrusive: utiliza scripts que son considerados intrusivos para la víctima o target.
+
+malware: revisa si hay conexiones abiertas por códigos maliciosos o backdoors (puertas traseras).
+
+safe: ejecuta scripts que no son intrusivos.
+
+vuln: descubre las vulnerabilidades más conocidas.
+
+all: ejecuta absolutamente todos los scripts con extensión NSE disponibles.
 
 Ejemplo auth:
 
