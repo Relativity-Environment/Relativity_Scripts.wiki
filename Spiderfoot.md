@@ -4,7 +4,10 @@ URL PROYECTO: [https://www.spiderfoot.net/documentation/](https://www.spiderfoot
 
 ## Uso básico
 
-Primero ejecutar "Start Spiderfoot.exe" , a continuación ejecutar Spiderfoot-Web_Service
+Primero ejecutar _Start Spiderfoot.exe_ , a continuación ejecutar _Spiderfoot-Web_Service_
 
 ![spiderfoot](https://user-images.githubusercontent.com/16743730/93714712-e37ad200-fb64-11ea-8d2b-0b28f32a2a68.png)
 
+Definir el objetivo y escanear
+
+[spiderfoot2](https://user-images.githubusercontent.com/16743730/93714822-68fe8200-fb65-11ea-84c2-3597453b3576.png)
