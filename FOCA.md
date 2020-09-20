@@ -12,3 +12,7 @@ Aunque la herramienta ya esta instalada es necesario instalar MSSQLSERVER Expres
 ## Mas info - Hacking FOCA - www.elladodelmal.com
 
 [https://www.elladodelmal.com/2010/08/hacking-foca-1-de-3.html](https://www.elladodelmal.com/2010/08/hacking-foca-1-de-3.html)
+
+[https://www.elladodelmal.com/2010/08/hacking-foca-2-de-3.html](https://www.elladodelmal.com/2010/08/hacking-foca-2-de-3.html)
+
+[https://www.elladodelmal.com/2010/09/hacking-foca-3-de-3.html](https://www.elladodelmal.com/2010/09/hacking-foca-3-de-3.html)
