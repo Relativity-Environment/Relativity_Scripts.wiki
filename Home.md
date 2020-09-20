@@ -19,3 +19,9 @@ Welcome to the Relativity_Scripts wiki!
 
 ### Metadatos
 [FOCA](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/FOCA)
+
+### OSINT
+
+### Red
+
+###
