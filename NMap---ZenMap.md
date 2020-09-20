@@ -20,6 +20,7 @@ Nmap se ejecuta desde cualquier terminal en Relativity Tools.
 
 El Centro Cristológico Nacional ofrece una [Guía Avanzada NMAP](https://concienciat.gva.es/wp-content/uploads/2018/03/infor_guia_avanzada_nmap.pdf)
 
+
 **EJEMPLOS**
 
 Existen tres tipos fundamentales de escaneo, el NULL (-sN), FIN (-sF) y Xmas (-sX). 
@@ -35,13 +36,19 @@ Tanto NULL, XMAS y FIN no pueden distinguir entre puertos abiertos y filtrados e
 Para ver mayor nivel de detalle uasr la opción -v.
 
 
+
 La opción -T es para especificar templates de Timing: 
 
 0 paranoid 
+
 1 sneaky  
+
 2 polite 
+
 3 normal
+
 4 agressive (recomendado para red local)
+
 5 insane 
 
 
