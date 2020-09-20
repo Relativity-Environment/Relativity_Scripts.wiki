@@ -16,3 +16,6 @@ Nmap se ejecuta desde cualquier terminal en Relativity Tools.
 `nmap -v -iR 10000 -Pn -p 80`
 
 
+## Guía Avanzada
+
+El Centro Cristológico Nacional ofrece una [Guía Avanzada NMAP](https://concienciat.gva.es/wp-content/uploads/2018/03/infor_guia_avanzada_nmap.pdf)
