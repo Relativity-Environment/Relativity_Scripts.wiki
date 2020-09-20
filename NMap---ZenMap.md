@@ -39,7 +39,7 @@ Para ver mayor nivel de detalle uasr la opción -v.
 ***
 
 
-**La opción -T es para especificar el Timing: **
+La opción -T es para especificar el Timing: 
 
 0 paranoid 
 
@@ -56,7 +56,7 @@ Para ver mayor nivel de detalle uasr la opción -v.
 ***
 
 
-**Barrido de ping:**
+Barrido de ping:
 
 `nmap -sP`
  
@@ -66,6 +66,8 @@ Descubrir todos los hosts de una red de clase C:
 
 `nmap -sP 192.168.0.*`
  
+
+***
 
 Escanear puertos puertos:
 
@@ -79,6 +81,8 @@ Especificar rangos de puertos:
 `nmap -p 21-23,1000-2000 192.168.1.1-14`
 
 
+***
+
 Escáner ARP:
 
 `nmap -sP -PR 192.168.*.*`
@@ -86,12 +90,16 @@ Escáner ARP:
 `nmap -sn --disable-arp-ping 192.168.0.*`
 
 
+***
+
 Escáner FIN (Agresivo):
  
 `nmap -sF -T4 192.168.1.4-8`
 
 `nmap -sF -T2 192.168.1.6`
 
+
+***
 
 Escáner NULL:
 
@@ -102,15 +110,21 @@ Escáner NULL:
 `nmap -sN -T2 -sV -p 80,21,23 192.168.4.1`
 
 
+***
+
 Escáner Xmas, el sondeo «Árbol de Navidad»:
 
 `nmap -sX -T2 -v2 -p 80 192.168.1.4`
 
 
+***
+
 Descubrir el sistema operativo:
 
 `nmap -sV -O -v 192.168.4.1`
 
+
+***
 
 Búsqueda de vulnerabilidades (Nmap Scripts):
 
