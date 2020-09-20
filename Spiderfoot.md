@@ -10,4 +10,4 @@ Primero ejecutar _Start Spiderfoot.exe_ , a continuación ejecutar _Spiderfoot-W
 
 Definir el objetivo y escanear
 
-[spiderfoot2](https://user-images.githubusercontent.com/16743730/93714822-68fe8200-fb65-11ea-84c2-3597453b3576.png)
+![spiderfoot2](https://user-images.githubusercontent.com/16743730/93714822-68fe8200-fb65-11ea-84c2-3597453b3576.png)
