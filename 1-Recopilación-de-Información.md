@@ -79,6 +79,8 @@ Welcome to the Relativity_Scripts wiki!
 
 [Swaks](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/Swaks)
 
+[iSMTP](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/iSMTP)
+
 ***
 
 ### SNMP
