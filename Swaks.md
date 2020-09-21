@@ -2,6 +2,8 @@ Swaks es una herramienta para pruebas SMTP funcional, flexible, programable y or
 
 URL PROYECTO: [https://github.com/jetmore/swaks](https://github.com/jetmore/swaks) || [https://jetmore.org/john/code/swaks/](https://jetmore.org/john/code/swaks/)
 
+Guía uso x-conocimientos: [https://x-conocimientos.blogspot.com/2013/07/kali-linux-information-gathering-smtp.html](https://x-conocimientos.blogspot.com/2013/07/kali-linux-information-gathering-smtp.html)
+
 ## Uso básico
 
 `perl .\swaks --to "alguna_cuenta@gmail.com" --from "tu_cuenta@tu_dominio.com" --server "tu_dominio.com:587" --auth LOGIN --auth-user "tu_cuenta@tu_dominio.com" --auth-password "tu_password" -tls`
