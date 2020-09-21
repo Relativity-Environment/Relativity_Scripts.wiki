@@ -36,6 +36,8 @@ Welcome to the Relativity_Scripts wiki!
 ### Metadatos
 [FOCA](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/FOCA)
 
+[Exiftool](https://github.com/Relativity-Environment/Relativity_Scripts/wiki/exiftool)
+
 ***
 
 ### OSINT
