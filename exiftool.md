@@ -1,0 +1,5 @@
+ExifTool es una biblioteca de Perl independiente de la plataforma más una aplicación de línea de comandos para leer, escribir y editar metainformación en una amplia variedad de archivos. ExifTool admite muchos formatos de metadatos diferentes, incluidos EXIF, GPS, IPTC, XMP, JFIF, GeoTIFF, ICC Profile, Photoshop IRB, FlashPix, AFCP e ID3, Lyrics3, así como las notas del creador de muchas cámaras digitales de Canon, Casio, DJI, FLIR, FujiFilm, GE, GoPro, HP, JVC / Victor, Kodak, Leaf, Minolta / Konica-Minolta, Motorola, Nikon, Nintendo, Olympus / Epson, Panasonic / Leica, Pentax / Asahi, Phase One, Reconyx, Ricoh, Samsung , Sanyo, Sigma / Foveon y Sony.
+
+URL PROYECTO: [https://exiftool.org/](https://exiftool.org/)
+
+exiftool-tutorial-series: [https://www.weareavp.com/exiftool-tutorial-series/](https://www.weareavp.com/exiftool-tutorial-series/)
